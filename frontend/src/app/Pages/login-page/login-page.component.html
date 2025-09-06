@@ -1,0 +1,26 @@
+<div class="signup-container login-page-container"> 
+    <img src="assets/logo.png" alt="EcoFinds Logo" class="brand-logo"> 
+    <h1 class="logo">EcoFinds</h1>
+    <p class="tagline">Find sustainable and eco-friendly products.</p>
+    
+    <form (ngSubmit)="onLogin()" #loginForm="ngForm">
+        <div class="input-group">
+            <input type="text" name="username" [(ngModel)]="username" class="input-field" placeholder="Username" required>
+        </div>
+        
+        <div class="input-group password-group">
+            <input type="password" name="password" [(ngModel)]="password" class="input-field" placeholder="Password" required>
+            <span class="password-toggle" (click)="togglePassword()">
+                <i [class]="showPassword ? 'ri-eye-off-line' : 'ri-eye-line'"></i>
+            </span>
+        </div>
+
+        <button type="submit" class="signup-btn">
+            <i class="ri-leaf-line icon-small"></i> Login
+        </button>
+    </form>
+    
+    <p class="login-link">
+        Don't have an account? <a routerLink="/Register">Sign up</a>
+    </p>
+</div>
